@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Rupali 👋
 
-<!--
-**honey271999/honey271999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer skilled in React.js, Next.js, JavaScript, and Tailwind CSS.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
+- React.js
+- Next.js
+- JavaScript
+- Tailwind CSS
+- Redux Toolkit
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Portfolio
+https://rupali-portfolio-ebon.vercel.app/
+
+## 📌 Featured Projects
+
+### Buyoff
+Responsive frontend application built using Next.js and Tailwind CSS.
+
+### BrainIQ
+Interactive and responsive UI with modern frontend architecture.
+
+### InfraCorridors
+Frontend development with reusable components and responsive layouts.
+
+### ThunderScript
+Modern React-based frontend with optimized UI/UX.
